@@ -91,18 +91,22 @@ def main(site):
             f'<meta property="og:description" content="{e(DESC)}">',
             f'<meta property="og:url" content="{BASE_URL}">',
             '<meta name="twitter:card" content="summary">']
+    beacon = ""
     tok_path = os.path.join(site, "analytics-token.txt")
     if os.path.exists(tok_path):
         tok = open(tok_path, encoding="utf-8").read().strip()
         if re.fullmatch(r"[0-9a-f]{32}", tok):
-            head.append("<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
-                        f"data-cf-beacon='{{\"token\": \"{tok}\"}}'></script>")
+            beacon = ("<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
+                      f"data-cf-beacon='{{\"token\": \"{tok}\"}}'></script><!-- End Cloudflare Web Analytics -->")
     gsc_path = os.path.join(site, "google-site-verification.txt")
     if os.path.exists(gsc_path):
         g = open(gsc_path, encoding="utf-8").read().strip()
         if re.fullmatch(r"[A-Za-z0-9_\-]{20,100}", g):
             head.append(f'<meta name="google-site-verification" content="{g}">')
     out = re.sub(r"<title>.*?</title>", f"<title>{e(TITLE)}</title>\n" + "\n".join(head), out, count=1)
+
+    if beacon:
+        out = out.replace("</body>", beacon + "\n</body>", 1)
 
     today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
     open(os.path.join(site, "index.html"), "w", encoding="utf-8").write(out)
