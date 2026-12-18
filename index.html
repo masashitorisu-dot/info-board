@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情報ボード｜市場の動き・政府動向・テクノロジーのまとめ</title>
+<meta name="description" content="米国株・日本株・金利為替・原油などの市場の数字と、経済産業省・デジタル庁・内閣府・金融庁の発表、AIやサイバーセキュリティの動きを、平日の朝と夕方に出典つきでまとめる情報ボードです。">
+<link rel="canonical" href="https://masashitorisu-dot.github.io/info-board/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="情報ボード｜市場の動き・政府動向・テクノロジーのまとめ">
+<meta property="og:description" content="米国株・日本株・金利為替・原油などの市場の数字と、経済産業省・デジタル庁・内閣府・金融庁の発表、AIやサイバーセキュリティの動きを、平日の朝と夕方に出典つきでまとめる情報ボードです。">
+<meta property="og:url" content="https://masashitorisu-dot.github.io/info-board/">
+<meta name="twitter:card" content="summary">
+<meta name="claude:search" content="市場の動き・政府動向・テクノロジーをテーマ別にまとめた情報ボード。株価の気配板のように、ダウ・日経平均・米10年債・原油などの値と前日比を大きな数字で並べ、上げは赤、下げは緑で示す。下に政府動向とテクノロジーの発表を行の一覧で載せ、表示するテーマを選べる。平日朝夕に自動更新。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ground:light-dark(#f3f3ef,#1b1b1b);--text:light-dark(#161616,#ededea);--sub:light-dark(#5a5a55,#a3a39d);--line:light-dark(#d9d9d4,#34342f);--up:light-dark(#d1281e,#ff6a5c);--dn:light-dark(#0e7c55,#3fcf98);--accent:var(--text);--card:var(--bg);--tag:var(--ground)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 "BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+.w{max-width:1100px;margin:0 auto;padding:0 max(16px,4vw)}
+header{padding-top:clamp(20px,3vw,36px)}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 20px}
+h1{margin:0;font-size:clamp(32px,4vw,40px);line-height:1.25;font-weight:700}
+.upd{margin:0;color:var(--sub);font-size:15px}
+.note{margin:12px 0 0;font-size:14px;color:var(--sub)}
+.board{margin-top:20px;background:var(--ground);border-top:4px solid var(--text)}
+.board .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));column-gap:40px}
+.q{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:0 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.q .nm{font-size:16px;font-weight:700}
+.q .nm small{display:block;font-size:13px;font-weight:400;color:var(--sub);line-height:1.4}
+.q .v{font-size:clamp(28px,3.6vw,40px);font-weight:700;line-height:1.1;text-align:right;white-space:nowrap}
+.q .c{grid-column:2;text-align:right;font-size:16px;font-weight:700;white-space:nowrap}
+.up .c{color:var(--up)}.dn .c{color:var(--dn)}.fl .c{color:var(--sub)}
+.q.txt .v{font-size:17px;white-space:normal;text-align:left;grid-column:1/-1}
+.bsrc{padding:10px 0 16px;font-size:13px;color:var(--sub)}
+.bsrc a{color:var(--sub)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 0}
+.tab{min-height:44px;padding:8px 16px;border:1px solid var(--text);border-radius:4px;background:var(--bg);color:var(--text);font:inherit;font-size:15px;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--text);color:var(--bg)}
+.tab .n{margin-left:6px;font-size:13px;opacity:.7}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--up);outline-offset:2px}
+.list{margin-top:8px}
+.row{display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 24px;padding:18px 0;border-bottom:1px solid var(--line)}
+.row>h2{margin:0;font-size:15px;line-height:1.6}
+.row>h2 small{display:block;font-weight:400;color:var(--sub);font-size:13px}
+.it+.it{margin-top:14px}
+.it .meta{margin:0;font-size:13px;color:var(--sub)}
+.it h3{margin:0 0 4px;font-size:18px;line-height:1.5}
+.it.q0 h3{font-size:15px;font-weight:400;color:var(--sub)}
+.it.q0 .tx,.it.q0 .meta{display:none}
+.newl{color:var(--up);font-weight:700;margin-right:8px}
+.tx,.it li{margin:0;font-size:15px;color:var(--sub);max-width:70ch}
+.it ul{margin:4px 0 0;padding-left:20px}
+.src{margin:4px 0 0;font-size:13px}a{color:var(--text)}
+.empty{margin:0;color:var(--sub);font-size:14px}
+.arc-btn{border-radius:4px!important}
+details.pick{margin-top:12px;font-size:14px}
+details.pick summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:4px 0 8px}
+.chip{min-height:40px;padding:4px 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--sub);font:inherit;font-size:14px;cursor:pointer}
+.chip[aria-pressed=true]{border-color:var(--text);color:var(--text);font-weight:700}
+footer{padding:32px 0 56px;color:var(--sub);font-size:14px}
+footer ol{margin:6px 0 0;padding-left:20px;max-width:70ch}
+.err{padding:24px 0}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="w"><div class="top"><h1>情報ボード</h1><p class="upd" id="upd">最終更新 2026年12月18日 06:55</p></div><p class="note" id="note" hidden></p></header>
+<section class="board" aria-label="市場の数字"><div class="w"><div class="in" id="board"><div class="q txt"><div class="nm">米国株<small>12月17日（米国時間）NY時間15:12時点</small></div><div class="v">ダウ 48,913.53ドル（+997.11）、ナスダック 24,412.36（+963.86、+4.11%）</div></div><div class="q txt"><div class="nm">日本株<small>12月17日（木）終値</small></div><div class="v">日経平均 59,765円96銭（+1,732円85銭）、TOPIX 3,815.97（+67.63）</div></div><div class="q txt"><div class="nm">日本株<small>12月18日 早朝</small></div><div class="v">CME日経平均先物 61,195円（大証終比 +1,295円）</div></div><div class="q txt"><div class="nm">金利・為替<small>NY時間12/17 15:12時点ほか</small></div><div class="v">米10年債 4.979%（+0.076）</div></div><div class="q txt"><div class="nm">原油・商品<small>12月18日 早朝</small></div><div class="v">WTI原油 81.22ドル（+2.88ドル）</div></div></div><div class="bsrc" id="bsrc"></div></div></section>
+<main id="main" class="w"><div class="list"><section class="row" id="t-us-stocks"><h2>米国株<small>市場</small></h2><div><article class="it"><p class="meta">12月17日（米国時間）NY時間15:12時点</p><h3>ダウ 48,913.53ドル（+997.11）、ナスダック 24,412.36（+963.86、+4.11%）</h3><p class="tx">引け直前の値で、確定した終値とS&amp;P500は未確認。半導体株がけん引し、ダウは一時1,000ドル超上昇。</p><p class="src"><a href="https://fx.minkabu.jp/news/387519" target="_blank" rel="noopener noreferrer">出典：みんかぶ（12/18 05:22）</a></p></article></div></section><section class="row" id="t-jp-stocks"><h2>日本株<small>市場</small></h2><div><article class="it"><p class="meta">12月17日（木）終値</p><h3>日経平均 59,765円96銭（+1,732円85銭）、TOPIX 3,815.97（+67.63）</h3><p class="tx">米中の半導体協力合意を受けたAI・半導体関連の買い。</p><p class="src"><a href="https://www.oanda.jp/lab-education/market_news/kn_2026121701001275/" target="_blank" rel="noopener noreferrer">出典：共同通信（OANDA掲載、12/17 15:46）</a></p></article><article class="it"><p class="meta">12月18日 早朝</p><h3>CME日経平均先物 61,195円（大証終比 +1,295円）</h3><p class="tx">今日の東京市場は大幅高で始まる可能性があります。</p><p class="src"><a href="https://fx.minkabu.jp/news/387519" target="_blank" rel="noopener noreferrer">出典：みんかぶ（12/18 05:22）</a></p></article></div></section><section class="row" id="t-rates-fx"><h2>金利・為替<small>市場</small></h2><div><article class="it"><p class="meta">NY時間12/17 15:12時点ほか</p><h3>米10年債 4.979%（+0.076）</h3><ul><li>ドル円は12/17深夜に161円付近まで一時下落との見出しあり。今朝の水準は未確認</li><li>国内長期金利の直近は 2.655%（12/17、OANDA）</li></ul><p class="src"><a href="https://fx.minkabu.jp/news/387519" target="_blank" rel="noopener noreferrer">出典：みんかぶ（12/18 05:22）</a></p></article></div></section><section class="row" id="t-commodities"><h2>原油・商品<small>市場</small></h2><div><article class="it"><p class="meta">12月18日 早朝</p><h3>WTI原油 81.22ドル（+2.88ドル）</h3><p class="tx">金など他の商品の価格は未確認。</p><p class="src"><a href="https://fx.minkabu.jp/news/387519" target="_blank" rel="noopener noreferrer">出典：みんかぶ（12/18 05:22）</a></p></article></div></section><section class="row" id="t-central-banks"><h2>中央銀行<small>市場</small></h2><div><p class="empty">次の更新から集めます。</p></div></section><section class="row" id="t-meti"><h2>経済産業省<small>政府動向</small></h2><div><article class="it"><p class="meta">経済産業省（12/17夜〜12/18朝）</p><h3>対象期間における目立った更新はありませんでした。</h3><p class="tx">ニュースリリースの一覧を確かめました。最新は12/17の会談2件と洋上風力の有望区域の整理です。</p><p class="src"><a href="https://www.meti.go.jp/press/index.html" target="_blank" rel="noopener noreferrer">出典：経済産業省</a></p></article></div></section><section class="row" id="t-digital"><h2>デジタル庁<small>政府動向</small></h2><div><article class="it"><p class="meta">デジタル庁（12/17夜〜12/18朝）</p><h3>対象期間における目立った更新はありませんでした。</h3><p class="tx">12/17の「AI駆動開発実践ガイドブック」のあとは、システム調達の公告（保険証利用受付システムの運用保守など）のみでした。</p><p class="src"><a href="https://www.digital.go.jp/news" target="_blank" rel="noopener noreferrer">出典：デジタル庁 新着・更新</a></p></article></div></section><section class="row" id="t-cao"><h2>内閣府<small>政府動向</small></h2><div><article class="it"><p class="meta">内閣府（内閣官房を含む）</p><h3>対象期間における目立った更新はありませんでした。</h3><p class="tx">報道発表の一覧を12/18朝に確かめましたが、IT・AI・金融システムに関わる新着はありませんでした（12/17は食品安全委員会の開催案内のみ）。</p></article></div></section><section class="row" id="t-fsa"><h2>金融庁<small>政府動向</small></h2><div><article class="it"><p class="meta">金融庁（2026年12月16日開催、12月17日掲載）</p><h3>AI等の健全な利活用の推進に関する研究会（第2回）</h3><p class="tx">AIエージェントが顧客に代わって取引する際に、誰の代理でどんな権限かを確かめる「KYA」の運用を論点に、DID・検証可能な証明情報（VC）を使う仕組みと課題を整理。あわせて耐量子暗号（PQC）への移行を取り上げ、重要システムは2030〜2032年頃、全体は2035年頃が政府の目安と説明。金融庁は暗号の利用台帳（クリプト・インベントリ）づくりの実証を進め、実務手引書を公表予定。</p><p class="src"><a href="https://www.fsa.go.jp/singi/ai_2026/shiryou/20261216.html" target="_blank" rel="noopener noreferrer">出典：金融庁</a></p></article></div></section><section class="row" id="t-ai"><h2>AI・生成AI<small>テクノロジー</small></h2><div><p class="empty">次の更新から集めます。</p></div></section><section class="row" id="t-security"><h2>サイバーセキュリティ<small>テクノロジー</small></h2><div><p class="empty">次の更新から集めます。</p></div></section></div></main>
+<footer class="w"><strong>このページについて</strong><ol><li>平日の朝と夕方に、ニュースサイトや各省庁の公式サイトなどWebの公開情報を集めて書き換えています。</li><li>数字の色は日本の相場表示にならい、上げを赤、下げを緑で示します。</li><li>各項目に出どころと時点を書きます。確かめられないものは「未確認」と書きます。</li><li>内容はまとめた時点のものです。投資などの判断は、各出典の一次情報でご確認ください。</li><li><strong>このページは情報提供のみを目的としたもので、投資助言ではありません。</strong>特定の銘柄や金融商品の売買を勧めるものではなく、内容の正確さや完全さを保証しません。投資の判断はご自身の責任で行ってください。</li></ol></footer>
+<!-- gov-archive:start（政府動向の「もっと見る」。定期更新では書き換えない） -->
+<style>
+.arc-btn{display:inline-flex;align-items:center;gap:6px;margin-top:12px;min-height:40px;padding:8px 14px;border:1px solid var(--accent);border-radius:999px;background:transparent;color:var(--accent);font:inherit;font-size:14px;cursor:pointer}
+.arc-btn:hover{background:var(--tag)}
+.arc-btn:focus-visible,.arc-x:focus-visible,.arc-item:focus-visible,.arc-back:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.arc-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.arc-ov{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.45)}
+.arc-ov.on{display:flex}
+.arc-box{width:100%;max-width:720px;max-height:calc(100vh - 32px);display:flex;flex-direction:column;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.arc-hd{display:flex;align-items:center;gap:8px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.arc-hd h2{flex:1;margin:0;font-size:17px;line-height:1.4}
+.arc-x,.arc-back{min-width:44px;min-height:40px;border:0;border-radius:8px;background:var(--tag);color:var(--accent);font:inherit;font-size:14px;cursor:pointer;padding:0 12px}
+.arc-bd{overflow-y:auto;padding:8px 16px 18px}
+.arc-note{margin:8px 0;font-size:13px;color:var(--sub)}
+.arc-list{list-style:none;margin:0;padding:0}
+.arc-item{display:block;width:100%;text-align:left;margin:0;padding:12px 4px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--text);font:inherit;cursor:pointer}
+.arc-item:hover{background:var(--tag)}
+.arc-item .d{display:block;font-size:12px;color:var(--sub)}
+.arc-item .t{display:block;font-size:15px;line-height:1.5}
+.arc-tag{display:inline-block;margin-right:6px;padding:1px 8px;border-radius:999px;background:var(--tag);color:var(--accent);font-size:12px}
+.arc-det h3{margin:12px 0 6px;font-size:17px;line-height:1.5}
+.arc-det h4{margin:16px 0 4px;font-size:14px;color:var(--sub)}
+.arc-det p,.arc-det li{font-size:15px;line-height:1.75}
+.arc-det ul{margin:4px 0;padding-left:20px}
+.arc-det a{color:var(--accent);overflow-wrap:anywhere}
+.arc-imp{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--tag)}
+@media(max-width:600px){.arc-ov{padding:0}.arc-box{max-height:100vh;height:100%;border-radius:0}}
+</style>
+<div class="arc-ov" id="arc-ov" role="dialog" aria-modal="true" aria-labelledby="arc-h">
+<div class="arc-box">
+<div class="arc-hd"><button type="button" class="arc-back" id="arc-back" hidden>一覧に戻る</button><h2 id="arc-h">過去の発表</h2><button type="button" class="arc-x" id="arc-x" aria-label="閉じる">閉じる</button></div>
+<div class="arc-bd" id="arc-bd"></div>
+</div>
+</div>
+
+<script>
+{
+let data=null,cur=null,lastBtn=null;
+const ov=document.getElementById('arc-ov'),bd=document.getElementById('arc-bd'),hd=document.getElementById('arc-h'),back=document.getElementById('arc-back');
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+const fmt=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||'');return m?`${+m[1]}年${+m[2]}月${+m[3]}日`:(s||'')};
+const safe=u=>/^https:\/\//.test(u||'')?u:'';
+function load(){
+  if(data)return Promise.resolve(data);
+  return fetch('gov-archive.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{data=Array.isArray(j.items)?j.items:[];return data});
+}
+function open(ag,btn){
+  cur=ag;lastBtn=btn||null;ov.classList.add('on');document.body.style.overflow='hidden';
+  hd.textContent=ag+'の過去の発表';back.hidden=true;bd.replaceChildren(el('p','arc-note','読み込み中です…'));
+  document.getElementById('arc-x').focus();
+  load().then(()=>list(ag)).catch(()=>{bd.replaceChildren(el('p','arc-note','過去の一覧を読み込めませんでした。時間をおいて開き直してください。'))});
+}
+function close(){ov.classList.remove('on');document.body.style.overflow='';if(lastBtn)lastBtn.focus()}
+function list(ag){
+  hd.textContent=ag+'の過去の発表';back.hidden=true;
+  const items=data.filter(x=>x.agency===ag).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+  const f=document.createDocumentFragment();
+  f.append(el('p','arc-note',items.length?`${items.length}件。見たい項目を選ぶと、資料全体の要約と資料へのリンクが出ます。`:'まだ貯まった発表はありません。次の更新から順に追加されます。'));
+  const ul=el('ul','arc-list');
+  for(const it of items){
+    const li=el('li'),b=el('button','arc-item');b.type='button';
+    const d=el('span','d');d.append(el('span','arc-tag',it.kind||'発表'),document.createTextNode(fmt(it.date)));
+    b.append(d,el('span','t',it.title||''));b.addEventListener('click',()=>detail(it));
+    li.append(b);ul.append(li);
+  }
+  f.append(ul);bd.replaceChildren(f);bd.scrollTop=0;
+}
+function detail(it){
+  back.hidden=false;hd.textContent=it.agency||'';
+  const w=el('div','arc-det');
+  const d=el('p','arc-note');d.append(el('span','arc-tag',it.kind||'発表'));if(it.status)d.append(el('span','arc-tag',it.status));d.append(document.createTextNode(fmt(it.date)+' 公表・掲載'));
+  w.append(d,el('h3',null,it.title||''));
+  w.append(el('h4',null,'資料全体の要約'),el('p',null,it.summary||'要約はありません。'));
+  if(Array.isArray(it.points)&&it.points.length){const ul=el('ul');it.points.forEach(p=>ul.append(el('li',null,p)));w.append(el('h4',null,'主な中身'),ul)}
+  const links=[];if(safe(it.url))links.push({name:'公式ページ（'+(it.agency||'')+'）',url:it.url});
+  (it.docs||[]).forEach(x=>{if(safe(x.url))links.push(x)});
+  if(links.length){const ul=el('ul');links.forEach(x=>{const a=el('a',null,x.name||x.url);a.href=x.url;a.target='_blank';a.rel='noopener noreferrer';const li=el('li');li.append(a);ul.append(li)});w.append(el('h4',null,'資料へのリンク'),ul)}
+  bd.replaceChildren(w);bd.scrollTop=0;back.focus();
+}
+back.addEventListener('click',()=>list(cur));
+document.getElementById('arc-x').addEventListener('click',close);
+ov.addEventListener('click',e=>{if(e.target===ov)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('on'))close()});
+window.arcOpen=open;
+}
+</script>
+<!-- gov-archive:end -->
+
+<script>
+{
+const KEY='infoboard-themes-v1';
+const AGENCY={meti:'経済産業省',digital:'デジタル庁',cao:'内閣府',fsa:'金融庁'};
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+const safe=u=>/^https:\/\//.test(u||'')?u:'';
+const quiet=c=>/目立った更新はありません/.test(c.title||'');
+const isNew=c=>/【新規】/.test(c.title||'');
+let board=null,sel=null;
+function saveSel(){try{localStorage.setItem(KEY,JSON.stringify([...sel]))}catch(e){}}
+function loadSel(ids){let v=null;try{v=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}return new Set(Array.isArray(v)?v.filter(x=>ids.includes(x)):ids)}
+function src(c){if(!c.source||!c.source.name)return null;const p=el('p','src');if(safe(c.source.url)){const a=el('a',null,'出典：'+c.source.name);a.href=c.source.url;a.target='_blank';a.rel='noopener noreferrer';p.append(a)}else p.textContent='出典：'+c.source.name;return p}
+function body(d,c){if(c.text)d.append(el('p','tx',c.text));if(Array.isArray(c.points)&&c.points.length){const ul=el('ul');c.points.forEach(p=>ul.append(el('li',null,p)));d.append(ul)}const s=src(c);if(s)d.append(s);return d}
+function moreBtn(t){if(!AGENCY[t.id]||!window.arcOpen)return null;const b=el('button','arc-btn','過去の発表をもっと見る');b.type='button';b.setAttribute('aria-label',AGENCY[t.id]+'の過去の発表をもっと見る');b.addEventListener('click',()=>window.arcOpen(AGENCY[t.id],b));return b}
+function boot(draw){
+  fetch('board.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{
+    board={updated:j.updated||'不明',notice:j.notice||'',themes:Array.isArray(j.themes)?j.themes:[],cards:Array.isArray(j.cards)?j.cards:[]};
+    sel=loadSel(board.themes.map(t=>t.id));draw();
+  }).catch(()=>{document.getElementById('main').replaceChildren(el('p','err','情報を読み込めませんでした。時間をおいて開き直してください。'))});
+}
+// "ダウ 48,913.53ドル（+997.11）、ナスダック 24,412.36（+963.86、+4.11%）" -> [{name,val,chg,dir}]
+function quotes(title){
+  const out=[];const re=/([^\s、（）]+)\s+([0-9][0-9,\.]*(?:円[0-9]+銭)?(?:ドル|円|%)?)\s*（([^）]*)）/g;let m;
+  while((m=re.exec(title||''))){const chg=m[3].trim().replace(/、/g,'　');const sg=(chg.match(/[+＋\-−]/)||[''])[0];const dir=/[+＋]/.test(sg)?1:sg?-1:0;out.push({name:m[1],val:m[2],chg,dir})}
+  return out;
+}
+
+let grp='すべて';
+function drawBoard(){
+  const b=document.getElementById('board');b.replaceChildren();const srcs=new Map();
+  board.themes.filter(t=>t.group==='市場').forEach(t=>board.cards.filter(c=>c.theme===t.id).forEach(c=>{
+    const qs=quotes(c.title);
+    if(c.source&&c.source.name)srcs.set(c.source.name,c.source.url);
+    if(!qs.length){const r=el('div','q txt');const n=el('div','nm',t.name);n.append(el('small',null,c.meta||''));r.append(n,el('div','v',c.title||''));b.append(r);return}
+    qs.forEach((q,i)=>{const r=el('div','q '+(q.dir>0?'up':q.dir<0?'dn':'fl'));const n=el('div','nm',q.name);n.append(el('small',null,i===0?(c.meta||''):t.name));
+      r.append(n,el('div','v',q.val),el('div','c',(q.dir>0?'▲ ':q.dir<0?'▼ ':'')+q.chg));b.append(r)})}));
+  const s=document.getElementById('bsrc');s.replaceChildren('出典：');[...srcs].forEach(([n,u],i)=>{if(i)s.append('、');if(safe(u)){const a=el('a',null,n);a.href=u;a.target='_blank';a.rel='noopener noreferrer';s.append(a)}else s.append(n)});
+  s.append('。前日比の色は上げが赤、下げが緑。詳しい説明は下の「市場」にあります。');
+}
+function draw(){
+  document.getElementById('upd').textContent='最終更新 '+board.updated;
+  const n=document.getElementById('note');if(board.notice){n.textContent=board.notice;n.hidden=false}
+  drawBoard();drawMain();
+}
+function drawMain(){
+  const m=document.getElementById('main');m.replaceChildren();
+  const groups=['すべて',...new Set(board.themes.map(t=>t.group))];
+  const tabs=el('div','tabs');tabs.setAttribute('role','group');tabs.setAttribute('aria-label','グループで絞る');
+  groups.forEach(g=>{const ts=board.themes.filter(t=>(g==='すべて'||t.group===g)&&sel.has(t.id));const nNew=board.cards.filter(c=>ts.some(t=>t.id===c.theme)&&isNew(c)).length;
+    const b=el('button','tab',g);b.type='button';b.setAttribute('aria-pressed',grp===g);if(nNew)b.append(el('span','n','新着'+nNew));
+    b.addEventListener('click',()=>{grp=g;drawMain()});tabs.append(b)});
+  m.append(tabs);
+  const pk=el('details','pick');const sm=el('summary',null,`表示するテーマを選ぶ（${sel.size}／${board.themes.length}）`);pk.append(sm);const ch=el('div','chips');
+  board.themes.forEach(t=>{const b=el('button','chip',t.name);b.type='button';b.title=t.desc||'';b.setAttribute('aria-pressed',sel.has(t.id));
+    b.addEventListener('click',()=>{sel.has(t.id)?sel.delete(t.id):sel.add(t.id);saveSel();drawMain();document.querySelector('details.pick').open=true});ch.append(b)});
+  pk.append(ch);m.append(pk);
+  const list=el('div','list');
+  const ts=board.themes.filter(t=>sel.has(t.id)&&(grp==='すべて'||t.group===grp));
+  if(!ts.length)list.append(el('p','empty','このグループには表示中のテーマがありません。「表示するテーマを選ぶ」から選べます。'));
+  ts.forEach(t=>{const r=el('section','row');r.id='t-'+t.id;const h=el('h2',null,t.name);h.append(el('small',null,t.group));r.append(h);
+    const col=el('div');const cs=board.cards.filter(c=>c.theme===t.id);
+    if(!cs.length)col.append(el('p','empty','次の更新から集めます。'));
+    cs.forEach(c=>{const it=el('article','it'+(quiet(c)?' q0':''));if(c.meta)it.append(el('p','meta',c.meta));const h3=el('h3');
+      if(isNew(c))h3.append(el('span','newl','新着'));h3.append((c.title||'').replace('【新規】',''));it.append(h3);body(it,c);col.append(it)});
+    const mb=moreBtn(t);if(mb)col.append(mb);r.append(col);list.append(r)});
+  m.append(list);
+}
+boot(draw);
+}
+</script>
+</body>
+</html>

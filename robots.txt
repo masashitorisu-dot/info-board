@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://masashitorisu-dot.github.io/info-board/sitemap.xml
