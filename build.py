@@ -97,6 +97,11 @@ def main(site):
         if re.fullmatch(r"[0-9a-f]{32}", tok):
             head.append("<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
                         f"data-cf-beacon='{{\"token\": \"{tok}\"}}'></script>")
+    gsc_path = os.path.join(site, "google-site-verification.txt")
+    if os.path.exists(gsc_path):
+        g = open(gsc_path, encoding="utf-8").read().strip()
+        if re.fullmatch(r"[A-Za-z0-9_\-]{20,100}", g):
+            head.append(f'<meta name="google-site-verification" content="{g}">')
     out = re.sub(r"<title>.*?</title>", f"<title>{e(TITLE)}</title>\n" + "\n".join(head), out, count=1)
 
     today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
