@@ -1,6 +1,6 @@
 {
- "updated": "2026年12月29日 17:20",
- "notice": "火曜夕方の更新です。日本株と国内金利は12/29、米国株・米金利・WTI原油・NY金は12/28（米国時間）の値です。12/29の米国市場の値は次の朝の更新で載せます。",
+ "updated": "2026年12月30日 07:20",
+ "notice": "水曜朝の更新です。米国株・米金利・原油・NY金は12/29（米国時間）、日本株と国内金利は12/29の値です。出典が「見出し」とあるものは、記事本文を確認できていません。",
  "themes": [
   {
    "id": "us-stocks",
@@ -72,36 +72,47 @@
  "cards": [
   {
    "theme": "us-stocks",
-   "meta": "12月28日（米国時間）終値",
-   "title": "ダウ 50,481.92ドル（-57.23）、ナスダック 25,090.63（-96.52）",
-   "text": "前日比はダウが0.11%安、ナスダックが0.38%安。米国のキューバ攻撃と半導体株の下げが重しになった。",
+   "meta": "12月29日（米国時間）終値",
+   "title": "ダウ 50,455.94ドル（-25.98）、ナスダック 24,936.33（-154.30）",
+   "text": "前日比はダウが0.1%安、ナスダックが0.6%安。大型ハイテク株とAI関連の半導体株が再び売られた。",
    "source": {
-    "name": "Yahoo Finance（12/28 引け後）",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    "name": "BNN Bloomberg（AP、12/29 引け後）",
+    "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
    }
   },
   {
    "theme": "us-stocks",
-   "meta": "12月28日（米国時間）終値",
-   "title": "S&P500 7,418.97（-11.96）",
-   "text": "0.16%の下落。小型株のラッセル2000は2,692.19（-0.34%）、変動の大きさを示すVIXは15.43（+4.12%）。",
+   "meta": "12月29日（米国時間）終値",
+   "title": "S&P500 7,393.40（-25.57）",
+   "text": "0.3%の下落。構成銘柄の約58%が値下がりした。年初からは約8%高く、10月につけた最高値まで5.5%以内の水準にある。",
    "source": {
-    "name": "Yahoo Finance（12/28 引け後）",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    "name": "BNN Bloomberg（AP、12/29 引け後）",
+    "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
    }
   },
   {
    "theme": "us-stocks",
-   "meta": "12月28日（米国時間）の値動き",
-   "title": "半導体・航空・クルーズ株が下落、レアアース関連は上昇",
+   "meta": "12月29日（米国時間）の値動き",
+   "title": "半導体株が続落、対中輸出規制の施行を前に売り",
    "points": [
-    "米当局がキューバ空域での米航空会社の飛行を禁止し、航空株が下げた。ロイヤル・カリビアンは4%近い下落",
-    "AI半導体の輸出規制法案は、トランプ大統領の署名がなくても成立する見通しと報じられ、半導体株が売られた",
-    "中国の対抗措置への思惑から、レアアース関連株は上昇した"
+    "マイクロンが4.5%安、エヌビディアが1.2%安、アルファベットが1.6%安",
+    "先端半導体の対中規制法は1月1日（金）に施行される",
+    "キューバの海軍造船所への米軍の攻撃を受け、旅行関連株も下げた",
+    "モデルナは6.9%高、オクタは5%高",
+    "今後の予定は、30日にFOMC議事要旨、31日に週間の新規失業保険申請件数"
    ],
    "source": {
-    "name": "Yahoo Finance（12/28 引け後）",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    "name": "BNN Bloomberg（AP、12/29 引け後）",
+    "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+   }
+  },
+  {
+   "theme": "jp-stocks",
+   "meta": "12月30日（水）朝・夜間取引終値",
+   "title": "日経225先物 60,700円（-230円）",
+   "text": "12月30日は東京市場の今年最後の取引日（大納会）で、年明けは1月4日に始まる。前日の米国市場では半導体株が下げた。限月は未確認。",
+   "source": {
+    "name": "株探の見出し（12/30 朝）"
    }
   },
   {
@@ -141,15 +152,26 @@
   },
   {
    "theme": "rates-fx",
-   "meta": "12月29日（火）15:47時点",
-   "title": "ドル円 162円75銭近辺",
+   "meta": "12月29日（米国時間）NY市場の引け",
+   "title": "ドル円 162円62銭（NY時間の高値162円78銭）",
    "points": [
-    "東京時間は午前に162円55銭まで下げ、午後に162円85銭まで上げた",
-    "ユーロドルは1.0665ドル近辺で、12月16日につけた年初来安値1.0663ドルに近い"
+    "米国の住宅価格指数（FHFA、10月）が前月比0.6%低下と予想に反して落ち込み、ドル買いがいったん後退した",
+    "その後は7年債入札の低調さと長期金利の上昇でドルが底堅く推移した",
+    "ユーロドルは1.0626ドルに下落して引けた"
    ],
    "source": {
-    "name": "みんかぶFX（12/29 15:47）",
-    "url": "https://fx.minkabu.jp/news/388308"
+    "name": "財経新聞（フィスコ、12/30 05:00）",
+    "url": "https://zaikei.co.jp/article/20261230/884977.html"
+   }
+  },
+  {
+   "theme": "rates-fx",
+   "meta": "12月29日（米国時間）終値",
+   "title": "米10年債利回り 5.06%（前日は5.04%）",
+   "text": "一時5.10%まで上昇した。30日（米国時間）にFOMC議事要旨の公表を控える。2年債の終値は未確認。",
+   "source": {
+    "name": "BNN Bloomberg（AP、12/29 引け後）",
+    "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
    }
   },
   {
@@ -160,16 +182,6 @@
    "source": {
     "name": "財経新聞（フィスコ、12/29 15:38）",
     "url": "https://www.zaikei.co.jp/article/20261229/884922.html"
-   }
-  },
-  {
-   "theme": "rates-fx",
-   "meta": "12月28日（米国時間）引け後",
-   "title": "米10年債利回り 5.04%（+0.01）",
-   "text": "30日（米国時間）のFOMC議事要旨の公表を前に、利回りは小幅に上昇した。2年債と30年債の終値は未確認。",
-   "source": {
-    "name": "Yahoo Finance（12/28 引け後）",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
    }
   },
   {
@@ -188,47 +200,55 @@
   },
   {
    "theme": "commodities",
-   "meta": "12月28日（米国時間）終値",
-   "title": "WTI原油 79.89ドル（-1.04ドル、-1.29%）",
-   "text": "2月限は続落。",
+   "meta": "12月29日（米国時間）終値",
+   "title": "WTI原油 78ドル台（-1.20%）",
+   "text": "続落。前日の終値は79.89ドルだった。セント単位の終値は未確認。",
+   "source": {
+    "name": "みんかぶFXと共同通信（OANDA掲載）の見出し（12/30 朝）"
+   }
+  },
+  {
+   "theme": "commodities",
+   "meta": "12月29日（米国時間）終値",
+   "title": "北海ブレント原油 89.37ドル（-0.9%）",
+   "text": "前日の90ドル台から下げた。2月より前の水準（約72ドル）はなお上回る。",
+   "source": {
+    "name": "BNN Bloomberg（AP、12/29 引け後）",
+    "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+   }
+  },
+  {
+   "theme": "commodities",
+   "meta": "12月29日（米国時間）終値",
+   "title": "NY金先物 続落、1.08%安",
+   "text": "米金利の上昇とドル高で売られた。終値の価格は未確認。",
+   "source": {
+    "name": "みんかぶFXの見出し（12/30 朝）"
+   }
+  },
+  {
+   "theme": "commodities",
+   "meta": "12月29日 6:00（米東部時間）時点",
+   "title": "金の現物 1オンス3,595.00ドル（-8.47ドル、-0.24%）",
+   "text": "NY市場が本格的に始まる前の値。その後、先物は下げて終えた。",
+   "source": {
+    "name": "Yahoo Finance（12/29）",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-29-110912368.html"
+   }
+  },
+  {
+   "theme": "central-banks",
+   "meta": "FRB（12月30日 公表予定）",
+   "title": "12月会合のFOMC議事要旨、日本時間12月31日4時に公表",
    "points": [
-    "来年は供給が余るというIEAの見通しが重しになった",
-    "米国がイランに直接協議を求める書簡を送ったと報じられ、中東の緊張が和らぐとの見方が出た",
-    "キューバ攻撃の直後は時間外で82.18ドルまで上げたが、続かなかった"
+    "12月の会合では、FF金利の誘導目標を0.25%引き上げて4.00〜4.25%とした。全会一致",
+    "参加者の見通しの中央値は2027年末で4.625%。0.25%の利上げ2回分にあたる",
+    "18人の見通しは、2027年に0.50%の利上げが9人、0.75%の利上げが8人、0.50%の利下げが1人",
+    "市場が織り込む1月の利上げ確率は約85%（12/24時点）"
    ],
    "source": {
-    "name": "みんかぶFX（12/29 05:47）",
-    "url": "https://fx.minkabu.jp/news/388263"
-   }
-  },
-  {
-   "theme": "commodities",
-   "meta": "12月29日（火）の表示値",
-   "title": "北海ブレント原油 90.43ドル（+0.28ドル、+0.31%）",
-   "text": "28日は0.69%安の90.17ドルだった。29日の値は取引途中のもので、正確な時刻は未確認。",
-   "source": {
-    "name": "Trading Economics（12/29 閲覧）",
-    "url": "https://jp.tradingeconomics.com/commodity/brent-crude-oil"
-   }
-  },
-  {
-   "theme": "commodities",
-   "meta": "12月28日（米国時間）引け後",
-   "title": "NY金先物 3,608.10ドル（-38.60ドル、-1.06%）",
-   "text": "反落。値は記事の表示時点のもので、清算値とは差がある場合がある。",
-   "source": {
-    "name": "Yahoo Finance（12/28 引け後）",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
-   }
-  },
-  {
-   "theme": "commodities",
-   "meta": "12月29日（火）10:26時点",
-   "title": "東京金先物 1グラム19,279円（+29円、+0.15%）",
-   "text": "2027年12月限。円安が支えになった。同じ時刻のNY金先物は時間外で3,622.10ドル（+0.53%）。東京金の終値は未確認。",
-   "source": {
-    "name": "みんかぶFX（12/29 10:37）",
-    "url": "https://fx.minkabu.jp/news/388288"
+    "name": "Newsquawk（12/24）",
+    "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
    }
   },
   {
@@ -245,20 +265,6 @@
    "source": {
     "name": "みんかぶFX（12/28 09:03）、採決と次回日程は前回掲載分",
     "url": "https://fx.minkabu.jp/news/388168"
-   }
-  },
-  {
-   "theme": "central-banks",
-   "meta": "FRB（12月30日 公表予定）",
-   "title": "12月会合のFOMC議事要旨、日本時間12月31日4時に公表",
-   "points": [
-    "公表は米東部時間30日14時の予定",
-    "12月9日の会合で、FF金利の誘導目標を4.00〜4.25%へ引き上げた",
-    "市場が織り込む1月の利上げ確率は82.7%（CME FedWatch、12/23時点）。28日時点の値は未確認"
-   ],
-   "source": {
-    "name": "Yahoo Finance（12/28）、公表時刻はNewsquawk",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
    }
   },
   {
@@ -467,6 +473,39 @@
   },
   {
    "theme": "ai",
+   "meta": "米下院（12月29日 報道）",
+   "title": "【新規】主要AI企業のトップ、2月に米下院の公聴会で証言へ",
+   "text": "オープンAIのアルトマン氏、マスク氏、グーグルのピチャイ氏、アンソロピックのアモデイ氏らが出席する見通し。AIの安全性への懸念が高まっていることが背景。開催日と議題の詳細は未確認。",
+   "source": {
+    "name": "AP、The Hill、ブルームバーグの見出し（12/29）"
+   }
+  },
+  {
+   "theme": "ai",
+   "meta": "米国の4州による訴訟（12月29日 報道）",
+   "title": "【新規】AI企業の安全対策をめぐる訴訟で、現・元研究者7人が陳述書",
+   "points": [
+    "ロードアイランドなど4州の司法長官が12月、オープンAI、アンソロピック、メタなどを提訴。安全が独立に確認されるまで、より高度なモデルの開発や公開を止めるよう求めている",
+    "陳述書は、安全審査の省略や約束の後退があったと主張。ロイターは内容を確認できていないとしている",
+    "オープンAIとアンソロピックは主張に反論し、メタはコメントを控えた"
+   ],
+   "source": {
+    "name": "Claims Journal（ロイター、12/29）",
+    "url": "https://www.claimsjournal.com/news/national/2026/12/29/342039.htm"
+   }
+  },
+  {
+   "theme": "ai",
+   "meta": "米国（1月1日 施行予定）",
+   "title": "【続報】先端半導体の対中規制法、1月1日に施行へ",
+   "text": "中国による先端半導体の入手を制限する法律。施行を前に、29日の米国市場ではAI関連の半導体株が売られた。",
+   "source": {
+    "name": "BNN Bloomberg（AP、12/29 引け後）",
+    "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+   }
+  },
+  {
+   "theme": "ai",
    "meta": "中国（12月29日 報道）",
    "title": "【新規】中国、AI法の草案を全人代常務委員会で初めて審議",
    "text": "全81条の草案が最初の審議にかけられた。AIの開発、安全管理、国際協力、法的責任を扱う。成立や施行の時期は未確認。",
@@ -476,83 +515,36 @@
    }
   },
   {
-   "theme": "ai",
-   "meta": "OpenAI（12月27日 公開）",
-   "title": "【新規】OpenAI、数学の難問「BSD予想」の証明案をAIが作ったと発表",
-   "points": [
-    "懸賞金のかかった「ミレニアム懸賞問題」の一つ、バーチ・スウィンナートン＝ダイアー予想の強い形が対象",
-    "論文原稿8本と、コンピューターで検証できる形式の証明を公開した",
-    "外部の研究者による機械検証は12/28時点で途中。数学者による独立した審査も必要で、証明が認められたわけではない"
-   ],
+   "theme": "security",
+   "meta": "グーグル（12月29日までに公表）",
+   "title": "【新規】グーグルに不正アクセス、AI「Gemini 4」の2モデルのコードが流出",
+   "text": "テスト環境に侵入され、コードの複製を取得されたと同社が公表した。利用者の情報への影響や侵入の経路は未確認。",
    "source": {
-    "name": "AI.info（12/28）",
-    "url": "https://ai.info/news/openai-strong-birch-swinnerton-dyer-claim"
-   }
-  },
-  {
-   "theme": "ai",
-   "meta": "シンガポール警察（12月28日 公表）",
-   "title": "シンガポール、NVIDIA製チップ搭載サーバーの違法な移転でMegaspeedを起訴",
-   "points": [
-    "対象はサーバー576台、約1億6,184万ドル相当。別の会社と共謀し、犯罪で得た利益にあたるサーバーを移転した疑い",
-    "一連の事件で起訴されたのは5人と7社になった",
-    "捜査は続いており、有罪が決まったわけではない"
-   ],
-   "source": {
-    "name": "シンガポール警察（12/28）",
-    "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
-   }
-  },
-  {
-   "theme": "ai",
-   "meta": "12月28日（米国時間）報道",
-   "title": "AI半導体の輸出規制法案、大統領の署名なしで成立する見通し",
-   "text": "トランプ大統領は署名しない考えを示した。法案は先端AI半導体の輸出管理を強めるもので、上下両院を通過済み。成立の時期は未確認。",
-   "source": {
-    "name": "Yahoo Finance（12/28 引け後）",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    "name": "CNET Japan、ビジネス＋ITの見出し（Yahoo!ニュース掲載）"
    }
   },
   {
    "theme": "security",
-   "meta": "ベネッセ（12月28日 第二報）",
-   "title": "【続報】ベネッセ、進研ゼミ中学講座の会員番号22,863件が参照された可能性",
-   "points": [
-    "大半の22,690件は会員番号のみ。114件は氏名などを含む可能性があり、61件はパスワードが不正に変更され初期化された（重複あり）",
-    "二次被害は確認されていない",
-    "個人向け・学校向けの全デジタルサービスを停止中。学校向けの一部は2027年1月5日ごろまで停止の予定で、個人向けの再開は未定"
-   ],
+   "meta": "トレジャー・ファクトリー（12月29日 報道）",
+   "title": "【新規】トレジャー・ファクトリーの通販サイトで決済画面が改ざん、約1,900件が漏えいのおそれ",
+   "text": "運営する2つの通販サイトが不正アクセスを受け、決済画面の一部が書き換えられた。クレジットカード番号などが対象。改ざんされていた期間は未確認。",
    "source": {
-    "name": "サイバーセキュリティ.com（12/29）",
-    "url": "https://cybersecurity-jp.com/news/121745"
+    "name": "NHK（12/29 20:47）",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261229de99311"
    }
   },
   {
    "theme": "security",
-   "meta": "フジッコ（12月25日 公表）",
-   "title": "【新規】フジッコの通販サイトに不正アクセス、顧客情報243万4,597件が漏えい",
+   "meta": "みずほ銀行（12月29日 掲載）",
+   "title": "【新規】みずほ銀行、1月1日2時〜3日8時にネットバンキングとアプリを休止",
    "points": [
-    "12/20に顧客データベースが不正に操作された。氏名、住所、生年月日、電話番号、メールアドレスなどが対象。件数はデータの数で、人数ではない",
-    "カード情報は150件が参照されたが、持ち出しは確認されていない。番号は一部を除き伏せ字にして暗号化していた",
-    "通販サイトは12/22に閉鎖。再開時期は示されていない"
+    "システムの安全を守るための予防措置で、不具合や不正アクセスは確認されていない",
+    "対象はみずほダイレクト、みずほ銀行アプリ、テレホンバンキング（自動音声）",
+    "急ぎの振り込みは近くのATMを案内している"
    ],
    "source": {
-    "name": "フジッコ（12/25）",
-    "url": "https://www.fujicco.co.jp/upload/pr_261225.pdf"
-   }
-  },
-  {
-   "theme": "security",
-   "meta": "Trellix（12月14日 公表、12月16日 更新）",
-   "title": "【新規】セキュリティ製品「Trellix HX」に深刻な脆弱性、修正前から悪用",
-   "points": [
-    "認証なしで、インターネットに公開された管理装置を乗っ取られるおそれがある（CVE-2026-13403など3件）",
-    "12/5に悪用を確認。少数の顧客から報告があった",
-    "修正は配信済み。HX-DMZはすぐにネットワークから切り離して修正を当て、侵害の有無も調べるよう求めている"
-   ],
-   "source": {
-    "name": "Trellix（12/16更新）",
-    "url": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/"
+    "name": "みずほ銀行（12/29）",
+    "url": "https://www.mizuhobank.co.jp/oshirase/direct_maintenance.html"
    }
   },
   {
