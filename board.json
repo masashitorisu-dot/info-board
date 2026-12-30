@@ -1,6 +1,6 @@
 {
- "updated": "2026年12月30日 17:20",
- "notice": "水曜夕方の更新です。日本株と国内金利は12/30（大納会）の終値、米国株と米金利は12/29（米国時間）の終値、原油と金は記載時刻の値です。東京市場は12/31〜1/3が休みで、1/4に再開します。出典が「見出し」とあるものは、記事本文を確認できていません。",
+ "updated": "2026年12月31日 07:20",
+ "notice": "木曜朝の更新です。米国株・米金利・ブレント原油・NY金は12/30（米国時間）の終値、日本株と国内金利は12/30（大納会）の終値です。東京市場は12/31〜1/3が休みで、1/4に再開します。",
  "themes": [
   {
    "id": "us-stocks",
@@ -72,38 +72,36 @@
  "cards": [
   {
    "theme": "us-stocks",
-   "meta": "12月29日（米国時間）終値",
-   "title": "ダウ 50,455.94ドル（-25.98）、ナスダック 24,936.33（-154.30）",
-   "text": "前日比はダウが0.1%安、ナスダックが0.6%安。大型ハイテク株とAI関連の半導体株が再び売られた。",
+   "meta": "12月30日（米国時間）終値",
+   "title": "ダウ 49,961.35ドル（-494.59）、ナスダック 24,729.82（-206.51）",
+   "text": "前日比はダウが0.98%安、ナスダックが0.83%安。ダウは終値で5万ドルを割り込んだ。",
    "source": {
-    "name": "BNN Bloomberg（AP、12/29 引け後）",
-    "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+    "name": "Yahoo Finance（12/30 終値）",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
    }
   },
   {
    "theme": "us-stocks",
-   "meta": "12月29日（米国時間）終値",
-   "title": "S&P500 7,393.40（-25.57）",
-   "text": "0.3%の下落。構成銘柄の約58%が値下がりした。年初からは約8%高く、10月につけた最高値まで5.5%以内の水準にある。",
+   "meta": "12月30日（米国時間）終値",
+   "title": "S&P500 7,331.17（-62.23）",
+   "text": "0.84%安で3日続落。",
    "source": {
-    "name": "BNN Bloomberg（AP、12/29 引け後）",
-    "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+    "name": "Yahoo Finance（12/30 終値）",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
    }
   },
   {
    "theme": "us-stocks",
-   "meta": "12月29日（米国時間）の値動き",
-   "title": "半導体株が続落、対中輸出規制の施行を前に売り",
+   "meta": "12月30日（米国時間）の値動き",
+   "title": "追加利上げの見通しとAI関連株への懸念で売り、サイバー関連株は上昇",
    "points": [
-    "マイクロンが4.5%安、エヌビディアが1.2%安、アルファベットが1.6%安",
-    "先端半導体の対中規制法は1月1日（金）に施行される",
-    "キューバの海軍造船所への米軍の攻撃を受け、旅行関連株も下げた",
-    "モデルナは6.9%高、オクタは5%高",
-    "今後の予定は、30日にFOMC議事要旨、31日に週間の新規失業保険申請件数"
+    "FOMC議事要旨で、ほぼ全員が追加利上げを見込んでいたことが分かった",
+    "エヌビディアが2.5%安、アルファベットが1.2%安",
+    "グーグルのコード流出の公表を受け、オクタが5.3%高、クラウドストライクが3.1%高、パロアルトネットワークスが2.6%高"
    ],
    "source": {
-    "name": "BNN Bloomberg（AP、12/29 引け後）",
-    "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+    "name": "AP（WPTF、12/30 引け後）",
+    "url": "https://www.wptf.com/2026/12/30/the-closing-bell-wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/"
    }
   },
   {
@@ -152,16 +150,26 @@
   },
   {
    "theme": "rates-fx",
-   "meta": "12月30日（水）16:11時点",
-   "title": "ドル円 162円45銭付近、午後に一時162円05銭まで急落",
+   "meta": "12月30日（米国時間）NY市場の引け",
+   "title": "ドル円 162円20銭（高値は162円58銭）",
    "points": [
-    "163円に近づき、政府・日銀の円買い介入への警戒が強い",
-    "年末で取引が薄く、持ち高の調整で値動きが大きくなった",
-    "ユーロ円は172円58銭付近、ユーロドルは1.0620ドル付近"
+    "インフレの長期化が意識されてドル買いで始まったが、原油安と米長期金利の低下で後退した",
+    "米国の12月シカゴ購買部協会景気指数は53.9で、予想の56.0を下回った",
+    "ユーロドルは1.0595ドルで引けた"
    ],
    "source": {
-    "name": "みんかぶFX（12/30 16:11）",
-    "url": "https://fx.minkabu.jp/news/388414"
+    "name": "Investing.com（フィスコ、12/30のNY為替概況）",
+    "url": "https://jp.investing.com/news/forex-news/article-1800979"
+   }
+  },
+  {
+   "theme": "rates-fx",
+   "meta": "12月30日（米国時間）終値",
+   "title": "米10年債利回り 5.06%（前日は5.07%）",
+   "text": "前日の値は29日遅くの水準。市場が織り込む1月の0.25%利上げの確率は85%で、1か月前の63%から上がった。2年債の終値は未確認。",
+   "source": {
+    "name": "AP（WPTF、12/30 引け後）",
+    "url": "https://www.wptf.com/2026/12/30/the-closing-bell-wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/"
    }
   },
   {
@@ -172,16 +180,6 @@
    "source": {
     "name": "財経新聞（フィスコ、12/30 15:37）",
     "url": "https://www.zaikei.co.jp/article/20261230/885072.html"
-   }
-  },
-  {
-   "theme": "rates-fx",
-   "meta": "12月29日（米国時間）終値",
-   "title": "米10年債利回り 5.06%（前日は5.04%）",
-   "text": "一時5.10%まで上昇した。30日（米国時間）にFOMC議事要旨の公表を控える。2年債の終値は未確認。",
-   "source": {
-    "name": "BNN Bloomberg（AP、12/29 引け後）",
-    "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
    }
   },
   {
@@ -200,32 +198,32 @@
   },
   {
    "theme": "commodities",
+   "meta": "12月30日（米国時間）終値",
+   "title": "北海ブレント原油 84.35ドル（-3.2%）",
+   "text": "取引の中心が2027年3月限に移った。3月限どうしの比較で、前日は87.18ドル。前回掲載の89.37ドルは2月限の値のため、そのまま比べられない。",
+   "source": {
+    "name": "AP（WPTF、12/30 引け後）",
+    "url": "https://www.wptf.com/2026/12/30/the-closing-bell-wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/"
+   }
+  },
+  {
+   "theme": "commodities",
+   "meta": "12月30日（米国時間）終値",
+   "title": "NY金先物 3,533.60ドル（-30.60ドル）",
+   "text": "1オンスあたり、2027年2月限。0.86%安で続落した。",
+   "source": {
+    "name": "みんかぶFX（12/31 03:52）",
+    "url": "https://fx.minkabu.jp/news/388461"
+   }
+  },
+  {
+   "theme": "commodities",
    "meta": "12月30日（水）16:05時点・時間外取引",
    "title": "WTI原油 78.01ドル（-0.92ドル）",
    "text": "前日比1.17%安。29日のNY市場でも1.20%下げており、軟調な動きが続いている。",
    "source": {
     "name": "みんかぶFX（12/30 16:17）",
     "url": "https://fx.minkabu.jp/news/388417"
-   }
-  },
-  {
-   "theme": "commodities",
-   "meta": "12月29日（米国時間）終値",
-   "title": "北海ブレント原油 89.37ドル（-0.9%）",
-   "text": "前日の90ドル台から下げた。2月より前の水準（約72ドル）はなお上回る。",
-   "source": {
-    "name": "BNN Bloomberg（AP、12/29 引け後）",
-    "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
-   }
-  },
-  {
-   "theme": "commodities",
-   "meta": "12月30日（水）16:05時点・時間外取引",
-   "title": "NY金先物 3,578.00ドル（+13.80ドル）",
-   "text": "1オンスあたり、2027年2月限。0.39%高。29日のNY市場で1.08%下げたあと、下げ渋っている。",
-   "source": {
-    "name": "みんかぶFX（12/30 16:18）",
-    "url": "https://fx.minkabu.jp/news/388416"
    }
   },
   {
@@ -240,17 +238,18 @@
   },
   {
    "theme": "central-banks",
-   "meta": "FRB（12月30日 公表予定）",
-   "title": "12月会合のFOMC議事要旨、日本時間12月31日4時に公表",
+   "meta": "FRB（12月30日 公表）",
+   "title": "【新規】12月会合の議事要旨、ほぼ全員が追加利上げは適切と判断",
    "points": [
-    "12月の会合では、FF金利の誘導目標を0.25%引き上げて4.00〜4.25%とした。全会一致",
-    "参加者の見通しの中央値は2027年末で4.625%。0.25%の利上げ2回分にあたる",
-    "18人の見通しは、2027年に0.50%の利上げが9人、0.75%の利上げが8人、0.50%の利下げが1人",
-    "市場が織り込む1月の利上げ確率は約85%（12/24時点）"
+    "12/8〜9の会合で、政策金利を0.25%引き上げて4.00〜4.25%とした。全会一致",
+    "物価の改善が見られなければ0.25%を超える幅で引き上げる用意がある、との意見も2人ほどから出た",
+    "大半の参加者は、物価の伸びの鈍化が止まったとみている。11月のコアPCEは3.4%",
+    "物価高の主因は、原油や関税よりもAI関連投資などによる景気の強さだとした",
+    "次回会合は2027年1月26〜27日"
    ],
    "source": {
-    "name": "Newsquawk（12/24）",
-    "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+    "name": "KELO（12/30）",
+    "url": "https://kelo.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/"
    }
   },
   {
@@ -475,21 +474,27 @@
   },
   {
    "theme": "ai",
-   "meta": "シンガポール（12月30日までの報道）",
-   "title": "【新規】シンガポール当局、エヌビディア製半導体を積むサーバー576台の不正移転でMegaspeedを起訴",
-   "text": "違法な移転を共謀したとする2件の罪。警察はサーバーの価値を約1億6,184万米ドルとしている。同社の主張は未確認。",
+   "meta": "スペースX・テスラ（12月30日 報道）",
+   "title": "【新規】スペースX、社内でのアンソロピックのAI利用を停止と報道",
+   "points": [
+    "スペースXの技術者が、自社のAI「Grok」の学習にアンソロピックのモデルを使い、同社が抗議したとされる",
+    "別のモデルの出力で学習させる「蒸留」と呼ばれる手法で、アンソロピックは規約で禁じている",
+    "テスラの従業員も使えなくなったという",
+    "どちらが利用を止めたかや、その後の再開については報道が分かれており、未確認"
+   ],
    "source": {
-    "name": "AI.info（12/30、シンガポール警察の発表を紹介）",
-    "url": "https://ai.info/daily/2026-12-30"
+    "name": "Quartz（12/30、ニューヨーク・タイムズの報道を紹介）",
+    "url": "https://qz.com/spacex-anthropic-ai-access-grok-training-123026"
    }
   },
   {
    "theme": "ai",
-   "meta": "米下院（12月29日 報道）",
-   "title": "主要AI企業のトップ、2月に米下院の公聴会で証言へ",
-   "text": "オープンAIのアルトマン氏、マスク氏、グーグルのピチャイ氏、アンソロピックのアモデイ氏らが出席する見通し。AIの安全性への懸念が高まっていることが背景。開催日と議題の詳細は未確認。",
+   "meta": "シンガポール（12月30日までの報道）",
+   "title": "シンガポール当局、エヌビディア製半導体を積むサーバー576台の不正移転でMegaspeedを起訴",
+   "text": "違法な移転を共謀したとする2件の罪。警察はサーバーの価値を約1億6,184万米ドルとしている。同社の主張は未確認。",
    "source": {
-    "name": "AP、The Hill、ブルームバーグの見出し（12/29）"
+    "name": "AI.info（12/30、シンガポール警察の発表を紹介）",
+    "url": "https://ai.info/daily/2026-12-30"
    }
   },
   {
@@ -518,37 +523,38 @@
   },
   {
    "theme": "security",
-   "meta": "TalentX・三井住友海上（12月29日 公表）",
-   "title": "【新規】採用管理サービス「MyTalent CRM」に不正アクセス、三井住友海上で最大21,159件",
+   "meta": "マツダ（12月30日 公表）",
+   "title": "【新規】マツダに不正アクセス、従業員や取引先など最大10,831件が漏えいの可能性",
    "points": [
-    "12月20日に運営会社のTalentXで発生。2022〜2026年度のキャリア採用候補者の氏名、連絡先、年収、職歴などが対象",
-    "うち8,725件は三井住友海上が削除済みの分で、一部がTalentXのデータベースに残っていた",
-    "口座番号やカード番号は含まれない。不正使用は確認されていない"
+    "12月24〜25日に発生。業務システムのアカウントを持つ人の氏名、メールアドレス、ユーザーID、パスワードが対象",
+    "顧客の個人情報とカード情報は含まれず、二次被害は確認されていない",
+    "対象アカウントのパスワードを初期化した。一部の業務システムを止めており、取引先や販売会社の業務に影響が出ている",
+    "同じパスワードを他で使っている場合は変更を呼びかけている"
    ],
    "source": {
-    "name": "三井住友海上（12/29）",
-    "url": "https://www.ms-ins.com/news/fy2026/pdf/1229_1.pdf"
+    "name": "マツダ（12/30）",
+    "url": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261230a.pdf"
    }
   },
   {
    "theme": "security",
-   "meta": "NTTPCコミュニケーションズ（12月29日 公表）",
-   "title": "【新規】「WebARENA VPSクラウド」の管理システムに不正アクセス、サービスを緊急停止",
+   "meta": "TOKIUM（12月30日 発表）",
+   "title": "【新規】請求書サービスのTOKIUM、請求書の送付元の一覧など約47万件が漏えい",
    "points": [
-    "12月28日2時5分に発生し、11時21分に停止した。侵入経路は調査中",
-    "731契約で、監視アラートの送付先メールアドレス、認証情報、サーバー情報が漏えいしたおそれ。カード情報は含まれない",
-    "同じパスワードを他で使っている場合は変更を勧めている",
-    "バックアップも取り出せず、2027年1月31日のサービス終了に向けたデータ移行に影響する可能性がある"
+    "9月16日に約47万件（推定）、12月20日に19,930件の送付元情報が取得された。件数は重複を含む",
+    "一覧を見られる範囲の制御に不備があった。12月20日に修正済み",
+    "請求書のファイル、送付元の電話番号・住所、ログインのIDとパスワードは含まれない",
+    "二次被害は確認されていない。公式発表の本文は未確認"
    ],
    "source": {
-    "name": "NTTPCコミュニケーションズ（12/29）",
-    "url": "https://www.nttpc.co.jp/press/info/2026/12/202612291000.html"
+    "name": "atsoho（12/30、TOKIUMの発表を紹介）",
+    "url": "https://atsoho.com/blog/tokium-invoice-upload-site-data-breach"
    }
   },
   {
    "theme": "security",
    "meta": "グーグル（12月29日 公表）",
-   "title": "【続報】「Gemini 4」2モデルのコード流出、利用者データへのアクセスは確認されず",
+   "title": "「Gemini 4」2モデルのコード流出、利用者データへのアクセスは確認されず",
    "points": [
     "12月24〜25日に、独立したクラウドのテスト環境へ侵入された。対象はGemini 4 HydrogenとGemini 4 Carbon",
     "従業員の認証情報に関わる脆弱性が悪用された",
