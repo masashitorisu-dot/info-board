@@ -1,6 +1,6 @@
 {
- "updated": "2026年12月31日 17:20",
- "notice": "木曜夕方の更新です。東京市場は12/31〜1/3が休みで、1/4に再開します。米国株・米金利・原油・NY金は12/30（米国時間）の終値、日本株と国内金利は12/30（大納会）の値です。米国市場は日本時間の今夜が年内最後の取引です。",
+ "updated": "2027年01月01日 07:20",
+ "notice": "元日の朝の更新です。東京市場は1/3まで休みで、1/4に再開します。米国市場も1/1は休みです。米国株・米金利・原油・金は12/31（米国時間）、日本株と国内金利は12/30（大納会）の値です。各府省は年末年始の休みで、12/28までの発表を載せています。",
  "themes": [
   {
    "id": "us-stocks",
@@ -72,36 +72,36 @@
  "cards": [
   {
    "theme": "us-stocks",
-   "meta": "12月30日（米国時間）終値",
-   "title": "ダウ 49,961.35ドル（-494.59）、ナスダック 24,729.82（-206.51）",
-   "text": "前日比はダウが0.98%安、ナスダックが0.83%安。ダウは終値で5万ドルを割り込んだ。",
+   "meta": "12月31日（米国時間）終値・年内最終日",
+   "title": "ダウ 49,519.62ドル（-441.73）、ナスダック 24,493.17（-236.65）",
+   "text": "前日比はダウが0.88%安、ナスダックが0.96%安。前日比の幅は前日の終値から計算した。米国市場は1月1日が休み。",
    "source": {
-    "name": "Yahoo Finance（12/30 終値）",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    "name": "The Motley Fool（12/31 終値）",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
    }
   },
   {
    "theme": "us-stocks",
-   "meta": "12月30日（米国時間）終値",
-   "title": "S&P500 7,331.17（-62.23）",
-   "text": "0.84%安で3日続落。",
+   "meta": "12月31日（米国時間）終値・年内最終日",
+   "title": "S&P500 7,265.34（-65.83）",
+   "text": "0.90%安で4日続落。2026年の年間では6.1%上昇し、伸びは2022年以来で最も小さかった。",
    "source": {
-    "name": "Yahoo Finance（12/30 終値）",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    "name": "The Motley Fool・AP（12/31）",
+    "url": "https://www.961bbb.com/2026/12/31/20344/"
    }
   },
   {
    "theme": "us-stocks",
-   "meta": "12月30日（米国時間）の値動き",
-   "title": "追加利上げの見通しとAI関連株への懸念で売り、サイバー関連株は上昇",
+   "meta": "12月31日（米国時間）の値動き",
+   "title": "原油高と金利上昇で幅広く売られ、銅関連株は上昇",
    "points": [
-    "FOMC議事要旨で、ほぼ全員が追加利上げを見込んでいたことが分かった",
-    "エヌビディアが2.5%安、アルファベットが1.2%安",
-    "グーグルのコード流出の公表を受け、オクタが5.3%高、クラウドストライクが3.1%高、パロアルトネットワークスが2.6%高"
+    "米政権がイランへの軍事的な選択肢を協議したとの報道で原油が急騰し、長期金利も上がった。S&P500の銘柄の約95%が下げた",
+    "エヌビディアが1.8%安、ブロードコムが1.6%安、マイクロンが2.8%安",
+    "精錬銅への関税の発表を受け、銅大手フリーポート・マクモランが12.7%高"
    ],
    "source": {
-    "name": "AP（WPTF、12/30 引け後）",
-    "url": "https://www.wptf.com/2026/12/30/the-closing-bell-wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/"
+    "name": "AP（961 BBB、12/31 引け後）",
+    "url": "https://www.961bbb.com/2026/12/31/20344/"
    }
   },
   {
@@ -150,26 +150,27 @@
   },
   {
    "theme": "rates-fx",
-   "meta": "12月31日（木）15時時点・東京",
-   "title": "ドル円 162円41銭（12時は162円39銭）",
+   "meta": "1月1日（金）5:01配信・ニューヨーク終盤",
+   "title": "ドル円 162円94銭",
    "points": [
-    "午前からのドル買いが続き、15時前に162円46銭まで上げた。その後は小動き",
-    "ユーロドルは1.0591ドル、ユーロ円は172円01銭",
-    "大晦日で取引は薄い。みんかぶFXは、為替介入への警戒が上値を抑えているとしている"
+    "一時162円95銭まで上げ、163円をうかがう展開になった。前日の東京15時は162円41銭",
+    "為替介入への警戒が上値を抑えている",
+    "薄商いのなか、オプション市場では急な円高に備える動きが小幅に強まった",
+    "この時刻より後の終値は未確認"
    ],
    "source": {
-    "name": "OANDA（東京外為概況、12/31 15:06）",
-    "url": "https://www.oanda.jp/lab-education/market_news/mn_1051459_202612311506/"
+    "name": "みんかぶFX（1/1 05:01）",
+    "url": "https://fx.minkabu.jp/news/388532"
    }
   },
   {
    "theme": "rates-fx",
-   "meta": "12月30日（米国時間）終値",
-   "title": "米10年債利回り 5.06%（前日は5.07%）",
-   "text": "前日の値は29日遅くの水準。市場が織り込む1月の0.25%利上げの確率は85%で、1か月前の63%から上がった。2年債の終値は未確認。",
+   "meta": "12月31日（米国時間）",
+   "title": "米10年債利回り 5.21%（前日は5.06%）",
+   "text": "2年債利回りも4.83%から4.99%へ上がった。2年債は2026年の初めに一時3.50%まで下がっていた。市場では1月の追加利上げを見込む声が多い。",
    "source": {
-    "name": "AP（WPTF、12/30 引け後）",
-    "url": "https://www.wptf.com/2026/12/30/the-closing-bell-wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/"
+    "name": "AP（961 BBB、12/31 引け後）",
+    "url": "https://www.961bbb.com/2026/12/31/20344/"
    }
   },
   {
@@ -198,42 +199,42 @@
   },
   {
    "theme": "commodities",
-   "meta": "12月30日（米国時間）終値",
-   "title": "WTI原油 76.36ドル（-2.57ドル）",
-   "text": "2027年2月限。3.26%安。米国による大規模なイラン攻撃が繰り返される可能性が下がったとの見方と、米原油在庫の減少の一服が重しになった。31日の日本時間15:40までに、イラン攻撃の再開検討の報道を受けて79ドル台へ反発した（みんかぶFX、12/31 15:40）。",
+   "meta": "12月31日（米国時間）終値",
+   "title": "WTI原油 80.87ドル（+4.51ドル）",
+   "text": "2027年2月限。5.91%の大幅高で、前日の下げを取り戻して80ドル台に乗せた。",
    "source": {
-    "name": "みんかぶFX（12/31 05:28）",
-    "url": "https://fx.minkabu.jp/news/388468"
+    "name": "みんかぶFX（1/1 04:45）",
+    "url": "https://fx.minkabu.jp/news/388531"
    }
   },
   {
    "theme": "commodities",
-   "meta": "12月30日（米国時間）終値",
-   "title": "北海ブレント原油 84.35ドル（-3.2%）",
-   "text": "取引の中心が2027年3月限に移った。3月限どうしの比較で、前日は87.18ドル。前回掲載の89.37ドルは2月限の値のため、そのまま比べられない。",
+   "meta": "12月31日（米国時間）終値",
+   "title": "北海ブレント原油 90.17ドル（+6.9%）",
+   "text": "米政権がイランへの軍事的な選択肢を協議したとの報道を受けて急騰した。前日は84.35ドル。",
    "source": {
-    "name": "AP（WPTF、12/30 引け後）",
-    "url": "https://www.wptf.com/2026/12/30/the-closing-bell-wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/"
+    "name": "AP（961 BBB、12/31 引け後）",
+    "url": "https://www.961bbb.com/2026/12/31/20344/"
    }
   },
   {
    "theme": "commodities",
-   "meta": "12月30日（米国時間）終値",
-   "title": "NY金先物 3,533.60ドル（-30.60ドル）",
-   "text": "1オンスあたり、2027年2月限。0.86%安で続落した。現物の金は、5週間ぶりの安値圏から約3,535ドルへ反発したと報じられている（Markets.com、12/31向けの記事。時刻は未確認）。",
+   "meta": "12月31日（米国時間）",
+   "title": "NY金 3,586.20ドル（+1.49%）",
+   "text": "1オンスあたり。前日までの続落から反発した。みんかぶFX（1/1 04:01）は先物の終値を1.79%高と伝えており、集計の時点が異なる可能性がある。先物の終値の金額は未確認。",
    "source": {
-    "name": "みんかぶFX（12/31 03:52）",
-    "url": "https://fx.minkabu.jp/news/388461"
+    "name": "The Motley Fool（12/31 終値）",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
    }
   },
   {
    "theme": "commodities",
-   "meta": "米国の関税（12月30日 発表）",
-   "title": "【新規】米国、精錬銅の輸入に1月1日から15%の関税",
-   "text": "2028年からは30%に上げる。国内の精錬能力の強化が狙いとされる。発表を受けてニューヨークの銅先物は15%高と急騰した。米政府の発表文は未確認。",
+   "meta": "米国の関税（1月1日 適用開始の予定）",
+   "title": "米国の精錬銅への関税、1月1日から15%",
+   "text": "2028年には30%へ上げる。発表を受けて銅の価格は12月31日に10%上がった。米政府の発表文は未確認。",
    "source": {
-    "name": "みんかぶFX（12/31 15:40）",
-    "url": "https://fx.minkabu.jp/news/388486"
+    "name": "AP（961 BBB、12/31 引け後）",
+    "url": "https://www.961bbb.com/2026/12/31/20344/"
    }
   },
   {
@@ -474,8 +475,23 @@
   },
   {
    "theme": "ai",
+   "meta": "米国の法律（1月1日 発効）",
+   "title": "【新規】先端AI半導体の対中輸出を制限する米国の法律が発効",
+   "points": [
+    "「2026年輸出管理近代化法」。トランプ大統領は署名も拒否もせず、そのまま成立する形になった",
+    "一定の性能を超えるデータセンター向けAI半導体の中国への出荷を禁じる。H200など旧世代の製品は許可の対象になり得る",
+    "半導体の所在の追跡、規制対象の機器を遠隔で使う場合の許可、罰則の強化も盛り込む",
+    "1月1日の発効は事前の報道による。発効後の当局の発表は未確認"
+   ],
+   "source": {
+    "name": "Tom's Hardware（12/28）、発効日はAP（12/31）でも確認",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority"
+   }
+  },
+  {
+   "theme": "ai",
    "meta": "米国議会（12月29日 発表）",
-   "title": "【新規】米下院の委員会、AI大手5社のトップを呼ぶ公聴会を2月9日に開催",
+   "title": "米下院の委員会、AI大手5社のトップを呼ぶ公聴会を2月9日に開催",
    "points": [
     "下院エネルギー・商業委員会の次期委員長が発表した",
     "アンソロピック、グーグル、メタ、オープンAI、スペースXの最高経営責任者が証言する予定",
@@ -484,21 +500,6 @@
    "source": {
     "name": "AI.info（12/30、委員会の発表とUPIの報道を紹介）",
     "url": "https://ai.info/news/house-ai-ceos-hearing-february-2027"
-   }
-  },
-  {
-   "theme": "ai",
-   "meta": "スペースX・テスラ（12月30日 報道）",
-   "title": "スペースX、社内でのアンソロピックのAI利用を停止と報道",
-   "points": [
-    "スペースXの技術者が、自社のAI「Grok」の学習にアンソロピックのモデルを使い、同社が抗議したとされる",
-    "別のモデルの出力で学習させる「蒸留」と呼ばれる手法で、アンソロピックは規約で禁じている",
-    "テスラの従業員も使えなくなったという",
-    "どちらが利用を止めたかや、その後の再開については報道が分かれており、未確認"
-   ],
-   "source": {
-    "name": "Quartz（12/30、ニューヨーク・タイムズの報道を紹介）",
-    "url": "https://qz.com/spacex-anthropic-ai-access-grok-training-123026"
    }
   },
   {
@@ -527,6 +528,31 @@
   },
   {
    "theme": "security",
+   "meta": "米CISA（12月30日 追加）",
+   "title": "【新規】悪用が確認された脆弱性に8件を追加、VMwareやPaperCutなど",
+   "points": [
+    "対象はTrellix HX（3件）、VMware vCenter（1件）、印刷管理のPaperCut NG/MF（4件）",
+    "Trellixの3件は組み合わせると、認証を回避してプログラムを実行できる",
+    "PaperCutは、インターネットから届くサーバーへの攻撃を少数確認したとしている",
+    "米政府機関の対応期限は、6件が1月2日、2件が1月13日"
+   ],
+   "source": {
+    "name": "The Hacker News（12/31）",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+   }
+  },
+  {
+   "theme": "security",
+   "meta": "鎌倉新書（12月30日 公表）",
+   "title": "【新規】鎌倉新書の子会社に不正アクセス、延べ約9.6万人分が漏えいのおそれ",
+   "text": "子会社のベル少額短期保険のWeb申込サイトなどが不正アクセスを受けた。会社の公式発表は未確認。",
+   "source": {
+    "name": "ネクストラボ（公表事案の一覧、12月分）",
+    "url": "https://nextlabs.jp/insights/security-log-2026-12/"
+   }
+  },
+  {
+   "theme": "security",
    "meta": "マツダ（12月30日 公表）",
    "title": "マツダに不正アクセス、従業員や取引先など最大10,831件が漏えいの可能性",
    "points": [
@@ -538,36 +564,6 @@
    "source": {
     "name": "マツダ（12/30）",
     "url": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261230a.pdf"
-   }
-  },
-  {
-   "theme": "security",
-   "meta": "TOKIUM（12月30日 発表）",
-   "title": "請求書サービスのTOKIUM、請求書の送付元の一覧など約47万件が漏えい",
-   "points": [
-    "9月16日に約47万件（推定）、12月20日に19,930件の送付元情報が取得された。件数は重複を含む",
-    "一覧を見られる範囲の制御に不備があった。12月20日に修正済み",
-    "請求書のファイル、送付元の電話番号・住所、ログインのIDとパスワードは含まれない",
-    "二次被害は確認されていない。公式発表の本文は未確認"
-   ],
-   "source": {
-    "name": "atsoho（12/30、TOKIUMの発表を紹介）",
-    "url": "https://atsoho.com/blog/tokium-invoice-upload-site-data-breach"
-   }
-  },
-  {
-   "theme": "security",
-   "meta": "グーグル（12月29日 公表）",
-   "title": "「Gemini 4」2モデルのコード流出、利用者データへのアクセスは確認されず",
-   "points": [
-    "12月24〜25日に、独立したクラウドのテスト環境へ侵入された。対象はGemini 4 HydrogenとGemini 4 Carbon",
-    "従業員の認証情報に関わる脆弱性が悪用された",
-    "モデルの改ざんや、顧客・利用者・学習データへの不正アクセスの形跡はないとしている。捜査機関と連携している",
-    "アンソロピックも同じ頃に同様の侵入の試みを検知して止め、影響はなかったと報じられた（Archyde、12/31。ロイターの報道を紹介）"
-   ],
-   "source": {
-    "name": "Google（公式ブログ、12/29）",
-    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
    }
   },
   {
